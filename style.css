@@ -1,0 +1,18 @@
+:root {
+  --font-titre: 'Pixelify Sans', sans-serif;
+  --font-texte: 'Montserrat', sans-serif;
+}
+
+h1, h2 , h3{
+    font-family: var(--font-titre);
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    margin: 0;
+    font-family: var(--font-texte);
+}
