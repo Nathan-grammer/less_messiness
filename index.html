@@ -10,13 +10,17 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <img src="" alt="logo">
+    <img src="logo.png" alt="logo" class="logo">
     <h1>Less messiness</h1>
     <h3>Bring order in your coding life</h3>
-    <div class="input">
-        <input type="text" id="taskinput" placeholder="Add your next task">
-        <button id="add" onclick="addtask"><ion-icon name="add-circle-outline"></ion-icon></button>
+
+    <div class="container">
+        <div class="input">
+            <input type="text" id="taskinput" placeholder="Add your next task">
+            <button id="add" onclick="addtask"><ion-icon name="add-circle-outline"></ion-icon></button>
+        </div>
     </div>
+    
 
     <div class="tasks">
         <ul id="tasklist"></ul>
