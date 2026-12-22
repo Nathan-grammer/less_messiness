@@ -30,8 +30,8 @@ Built initially as a lightweight web app (HTML, CSS, JavaScript), it runs locall
 
 to do:
 
-1. \[ ] create a logo
-2. \[ ] modify the input and button aspect
+
+2. \[ ] modify the input and button aspect (mid)
 3. \[ ] start to work on the js
 
 
